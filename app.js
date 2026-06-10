@@ -1061,14 +1061,14 @@ function updateInsightsPane() {
       // Close other accordions
       document.querySelectorAll(".accordion-item").forEach(el => {
         el.classList.remove("active");
-        el.querySelector(".accordion-content").style.max-height = "0px";
+        el.querySelector(".accordion-content").style.maxHeight = "0px";
         el.querySelector(".accordion-content").style.marginTop = "0px";
       });
 
       if (!isActive) {
         accordionItem.classList.add("active");
         const content = accordionItem.querySelector(".accordion-content");
-        content.style.max-height = "150px";
+        content.style.maxHeight = "150px";
         content.style.marginTop = "12px";
       }
     });
